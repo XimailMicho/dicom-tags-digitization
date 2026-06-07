@@ -1,0 +1,22 @@
+LOINC_Code,Display_Name,Short_Name,Definition,Status,Class,Component,System,Scale,Method,Units,Excel_Match
+,Left ventricular Ejection fraction by US,,,,,,,,,,No
+,Left ventricular Fractional shortening minor axis by US,,,,,,,,,,No
+,Left ventricular End-diastolic volume by US,,,,,,,,,,No
+,Left ventricular End-systolic volume by US,,,,,,,,,,No
+,Left ventricular Internal diameter minor axis diastole by US,,,,,,,,,,No
+,Left ventricular Internal diameter minor axis systole by US,,,,,,,,,,No
+,Interventricular septum Thickness during diastole by US,,,,,,,,,,No
+,Left ventricular posterior wall Thickness during diastole by US,,,,,,,,,,No
+,Heart rate,,,,,,,,,,No
+,Circulatory system Peak systolic flow velocity US.doppler,,,,,,,,,,No
+,Peak pressure gradient by US+Calculated,,,,,,,,,,No
+,Mean pressure gradient by US.doppler,,,,,,,,,,No
+,Circulatory system Mean blood flow velocity by US.doppler,,,,,,,,,,No
+,Blood velocity-time integral by US.doppler,,,,,,,,,,No
+,Mitral valve Peak E wave by US.doppler,,,,,,,,,,No
+,Mitral valve Peak A wave by US.doppler,,,,,,,,,,No
+,Mitral valve Peak E wave/Peak A wave by US.doppler,,,,,,,,,,No
+,Circulatory system Deceleration [Time] by US,,,,,,,,,,No
+,Deceleration slope [Velocity] by US,,,,,,,,,,No
+,Right atrial Intrachamber mean systole pressure by US,,,,,,,,,,No
+,Right ventricular Minor axis.maximum [Length] by US 2D,,,,,,,,,,No
