@@ -1,0 +1,228 @@
+coding_scheme,code_value,code_meaning,cid_source
+PREVÂ,BÂ DCMR Context Groups (Normative),ÂNext,CID_12300
+LN,79940-3,Aortic annulus diameter,CID_12300
+LN,79941-1,Aortic regurgitant flow,CID_12300
+LN,79942-9,Aortic regurgitant fraction,CID_12300
+LN,79943-7,Aortic regurgitant jet area/LVOT area %,CID_12300
+LN,79944-5,Aortic regurgitant jet width/LVOT width %,CID_12300
+LN,79945-2,Aortic regurgitation PISA radius,CID_12300
+LN,79946-0,Aortic regurgitation PISA velocity,CID_12300
+LN,79947-8,Aortic regurgitation pressure half-time,CID_12300
+LN,79948-6,Aortic regurgitation vena contracta width,CID_12300
+LN,79949-4,Aortic regurgitation Vmax,CID_12300
+LN,79950-2,Aortic regurgitation volume (Continuity VTI),CID_12300
+LN,79951-0,Aortic regurgitation volume (PISA),CID_12300
+LN,79952-8,Aortic regurgitation VTI,CID_12300
+LN,79953-6,Aortic root diameter,CID_12300
+LN,79954-4,Aortic root diameter / BSA,CID_12300
+LN,79955-1,Aortic sinotubular junction dimension,CID_12300
+LN,79956-9,Aortic valve area (Continuity Vmax),CID_12300
+LN,79957-7,Aortic valve area (Continuity Vmax) / BSA,CID_12300
+LN,79958-5,Aortic valve area (Continuity VTI),CID_12300
+LN,79959-3,Aortic valve area (Continuity VTI) / BSA,CID_12300
+LN,79960-1,Aortic valve effective regurgitant orifice area,CID_12300
+LN,79961-9,Aortic valve mean blood velocity,CID_12300
+LN,79962-7,Aortic valve mean gradient,CID_12300
+LN,79963-5,Aortic valve peak instantaneous gradient,CID_12300
+LN,79964-3,Aortic valve Vmax,CID_12300
+LN,79965-0,Aortic valve VTI,CID_12300
+LN,79966-8,Ascending Aorta Dimension,CID_12300
+LN,79967-6,Inferior vena cava diameter,CID_12300
+LN,79968-4,Interventricular septum diastolic dimension MM,CID_12300
+LN,79969-2,Interventricular septum diastolic dimension 2D,CID_12300
+LN,79970-0,Interventricular septum systolic dimension MM,CID_12300
+LN,79971-8,Interventricular septum systolic dimension 2D,CID_12300
+LN,79972-6,Interventricular septum time to peak displacement,CID_12300
+LN,79973-4,Left atrial end systolic area 2C,CID_12300
+LN,79974-2,Left atrial end systolic area 4C,CID_12300
+LN,79975-9,Left atrial end systolic diameter (AP) 2D,CID_12300
+LN,79976-7,Left atrial end systolic diameter (AP) 2D / BSA,CID_12300
+LN,79977-5,Left atrial end systolic diameter (AP) MM,CID_12300
+LN,79978-3,Left atrial end systolic diameter (AP) MM / BSA,CID_12300
+LN,79979-1,Left atrial end systolic length 2C,CID_12300
+LN,79980-9,Left atrial end systolic length 4C,CID_12300
+LN,79981-7,Left atrial end systolic volume biplane (area-length),CID_12300
+LN,79982-5,Left atrial end systolic volume biplane (area-length) / BSA,CID_12300
+LN,79983-3,Left atrial end systolic volume biplane (MOD),CID_12300
+LN,79984-1,Left atrial end systolic volume biplane (MOD) / BSA,CID_12300
+LN,79985-8,Left atrial end systolic volume single plane 2C (MOD),CID_12300
+LN,79986-6,Left atrial end systolic volume single plane 4C (MOD),CID_12300
+LN,79987-4,Left pulmonary artery diameter,CID_12300
+LN,79988-2,Left venticular posterior wall time to peak displacement,CID_12300
+LN,79989-0,Left ventricular pre-ejection period,CID_12300
+LN,77891-0,Left ventricular ejection fraction (Teichholz) 2D,CID_12300
+LN,18049-7,Left ventricular ejection fraction (Teichholz) MM,CID_12300
+LN,79990-8,Left ventricular ejection fraction 3D,CID_12300
+LN,79991-6,Left ventricular ejection fraction biplane (MOD),CID_12300
+LN,79992-4,Left ventricular ejection fraction single plane 2C (MOD),CID_12300
+LN,79993-2,Left ventricular ejection fraction single plane 4C (MOD),CID_12300
+LN,79994-0,Left ventricular end diastolic length 4C,CID_12300
+LN,79995-7,Left ventricular end diastolic volume (3D),CID_12300
+LN,79996-5,Left ventricular end diastolic volume biplane (MOD),CID_12300
+LN,79997-3,Left ventricular end diastolic volume biplane (MOD) / BSA,CID_12300
+LN,79998-1,Left ventricular end diastolic volume single plane 2C (MOD),CID_12300
+LN,79999-9,Left ventricular end diastolic volume single plane 4C (MOD),CID_12300
+LN,80000-3,Left ventricular end systolic volume (3D),CID_12300
+LN,80001-1,Left ventricular end systolic volume biplane (MOD),CID_12300
+LN,80002-9,Left ventricular end systolic volume biplane (MOD) / BSA,CID_12300
+LN,80003-7,Left ventricular end systolic volume single plane 2C (MOD),CID_12300
+LN,80004-5,Left ventricular end systolic volume single plane 4C (MOD),CID_12300
+LN,80005-2,Left ventricular endocardial area SAX PM level,CID_12300
+LN,80006-0,Left ventricular epicardial area SAX PM level,CID_12300
+LN,29434-8,Left ventricular fractional shortening (of minor axis) (2D),CID_12300
+LN,29435-5,Left ventricular fractional shortening (of minor axis) (MM),CID_12300
+LN,80007-8,Left ventricular internal diastolic dimension - 2D,CID_12300
+LN,80008-6,Left ventricular internal diastolic dimension - MM,CID_12300
+LN,80009-4,Left ventricular internal diastolic dimension / BSA,CID_12300
+LN,80010-2,Left ventricular internal diastolic dimension / BSA,CID_12300
+LN,80011-0,Left ventricular internal systolic dimension - 2D,CID_12300
+LN,80012-8,Left ventricular internal systolic dimension - MM,CID_12300
+LN,80013-6,Left ventricular internal systolic dimension / BSA,CID_12300
+LN,80014-4,Left ventricular internal systolic dimension / BSA,CID_12300
+LN,18071-1,Left ventricular isovolumic relaxation time by Doppler,CID_12300
+LN,80015-1,Left ventricular isovolumic relaxation time by TDI,CID_12300
+LN,80016-9,Left ventricular mass (area-length),CID_12300
+LN,80017-7,Left ventricular mass (area-length) / BSA,CID_12300
+LN,80018-5,Left ventricular mass (area-length) / height^^2.7,CID_12300
+LN,80019-3,Left ventricular mass (dimension method) 2D,CID_12300
+LN,80020-1,Left ventricular mass (dimension method) 2D / BSA,CID_12300
+LN,80021-9,Left ventricular mass (dimension method) 2D / height^^2.7,CID_12300
+LN,80022-7,Left ventricular mass (dimension method) MM,CID_12300
+LN,80023-5,Left ventricular mass (dimension method) MM / BSA,CID_12300
+LN,80024-3,Left ventricular mass (dimension method) MM / height^^2.7,CID_12300
+LN,80025-0,Left ventricular mass (truncated ellipse),CID_12300
+LN,80026-8,Left ventricular mass (truncated ellipse) / BSA,CID_12300
+LN,80027-6,Left ventricular mass (truncated ellipse) / height^^2.7,CID_12300
+LN,80028-4,Left ventricular outflow tract dimension (2D),CID_12300
+LN,80029-2,Left ventricular outflow tract Vmax,CID_12300
+LN,80030-0,Left ventricular outflow tract VTI,CID_12300
+LN,80031-8,Left ventricular posterior wall diastolic thickness,CID_12300
+LN,80032-6,Left ventricular posterior wall diastolic thickness,CID_12300
+LN,80033-4,Left ventricular posterior wall systolic thickness,CID_12300
+LN,80034-2,Left ventricular posterior wall systolic thickness,CID_12300
+LN,80035-9,Left ventricular stroke volume 3D,CID_12300
+LN,80036-7,LV basal anterior time to S Vmax (Ts-basal anterior),CID_12300
+LN,80037-5,LV basal anteroseptal time to S Vmax (TS-basal anteroseptal),CID_12300
+LN,80038-3,LV basal inferior time to S Vmax (Ts-basal inferior),CID_12300
+LN,80039-1,LV basal lateral time to S Vmax (Ts-basal lateral),CID_12300
+LN,80040-9,LV basal posterior time to S Vmax (Ts-basal posterior),CID_12300
+LN,80041-7,LV basal septal time to S Vmax (Ts-basal septal),CID_12300
+LN,80042-5,LV mid anterior time to S Vmax (Ts-mid anterior),CID_12300
+LN,80043-3,LV mid anteroseptal time to S Vmax (Ts-mid anteroseptal),CID_12300
+LN,80044-1,LV mid inferior time to S Vmax (Ts-mid inferior),CID_12300
+LN,80045-8,LV mid lateral time to S Vmax (Ts-mid lateral),CID_12300
+LN,80046-6,LV mid posterior time to S Vmax (Ts-mid posterior),CID_12300
+LN,80047-4,LV mid septal time to S Vmax (Ts-mid septal),CID_12300
+LN,80048-2,LV Ts-SD (Dyssynchrony Index),CID_12300
+LN,80049-0,Main pulmonary artery diameter,CID_12300
+LN,11720-0,Main pulmonary artery S-wave Vmax,CID_12300
+LN,80050-8,Mitral annulus diastolic diameter - A2C,CID_12300
+LN,80051-6,Mitral annulus diastolic diameter - A4C,CID_12300
+LN,80052-4,Mitral annulus diastolic diameter - PLAX,CID_12300
+LN,80053-2,Mitral annulus VTI,CID_12300
+LN,80054-0,Mitral lateral e-prime Vmax,CID_12300
+LN,80057-3,Mitral regurgitant flow (PISA),CID_12300
+LN,80055-7,Mitral regurgitant fraction (Continuity VTI),CID_12300
+LN,80056-5,Mitral regurgitant fraction (PISA),CID_12300
+LN,80058-1,Mitral regurgitation peak gradient,CID_12300
+LN,80059-9,Mitral regurgitation PISA radius,CID_12300
+LN,80060-7,Mitral regurgitation PISA velocity,CID_12300
+LN,80061-5,Mitral regurgitation vena contracta width,CID_12300
+LN,80062-3,Mitral regurgitation Vmax,CID_12300
+LN,80063-1,Mitral regurgitation volume (Continuity VTI),CID_12300
+LN,80064-9,Mitral regurgitation volume (PISA),CID_12300
+LN,79911-4,Mitral septal e-prime Vmax,CID_12300
+LN,80067-2,Mitral valve area (PISA),CID_12300
+LN,80068-0,Mitral valve area (Planimetry),CID_12300
+LN,80069-8,Mitral valve area (Pressure Half-Time),CID_12300
+LN,80065-6,Mitral valve A-wave duration,CID_12300
+LN,80066-4,Mitral valve A-wave Vmax,CID_12300
+LN,78191-4,Mitral valve deceleration time,CID_12300
+LN,80071-4,Mitral valve effective regurgitant orifice area (PISA),CID_12300
+LN,18038-0,Mitral valve E-to-A ratio,CID_12300
+LN,80070-6,Mitral valve E-wave Vmax,CID_12300
+LN,80072-2,Mitral valve flow propagation velocity (Vp),CID_12300
+LN,80073-0,Mitral valve mean gradient,CID_12300
+LN,80074-8,Mitral valve peak instantaneous gradient,CID_12300
+LN,79912-2,Mitral valve pressure half-time,CID_12300
+LN,79913-0,Mitral valve Vmax,CID_12300
+LN,79914-8,Mitral valve VTI,CID_12300
+LN,78184-9,Pulmonary vein A-wave duration,CID_12300
+LN,79915-5,Pulmonary vein A-wave Vmax,CID_12300
+LN,79916-3,Pulmonary vein D-wave Vmax,CID_12300
+LN,79917-1,Pulmonary vein S-wave Vmax,CID_12300
+LN,79909-8,Pulmonic annulus diameter,CID_12300
+LN,79934-6,Pulmonic regurgitation end diastolic peak gradient,CID_12300
+LN,79918-9,Pulmonic regurgitation end diastolic velocity,CID_12300
+LN,79919-7,Pulmonic regurgitation Vmax,CID_12300
+LN,79928-8,Pulmonic valve acceleration time,CID_12300
+LN,18042-2,Pulmonic valve ejection time,CID_12300
+LN,79935-3,Pulmonic valve peak gradient,CID_12300
+LN,79920-5,Pulmonic valve Vmax,CID_12300
+LN,79910-6,Pulmonic valve VTI,CID_12300
+LN,80075-5,Right atrial end systolic area 4C,CID_12300
+LN,80076-3,Right atrial major axis dimension 4C,CID_12300
+LN,80077-1,Right atrial minor axis dimension 4C,CID_12300
+LN,80078-9,Right atrial minor axis dimension 4C / BSA,CID_12300
+LN,80079-7,Right pulmonary artery diameter,CID_12300
+LN,80080-5,Right ventricular basal dimension 4C,CID_12300
+LN,79929-6,Right ventricular ejection time,CID_12300
+LN,80081-3,Right ventricular end diastolic area 4C,CID_12300
+LN,80082-1,Right ventricular end systolic area 4C,CID_12300
+LN,79936-1,Right ventricular fractional area change,CID_12300
+LN,80083-9,Right ventricular free wall thickness 2D,CID_12300
+LN,80084-7,Right ventricular free wall thickness MM,CID_12300
+LN,80085-4,Right ventricular mid-cavity dimension 4C,CID_12300
+LN,80086-2,Right ventricular myocardial performance index,CID_12300
+LN,80087-0,Right ventricular outflow tract diameter at pulmonic valve (RVOT-Distal),CID_12300
+LN,80088-8,Right ventricular outflow tract diameter at subvalvular level (RVOT-Proximal),CID_12300
+LN,80089-6,Right ventricular outflow tract VTI,CID_12300
+LN,80090-4,Right ventricular pre-ejection period,CID_12300
+LN,77903-3,Tricuspid Annular Plane Systolic Excursion (TAPSE),CID_12300
+LN,80091-2,Tricuspid annulus diameter,CID_12300
+LN,79937-9,Tricuspid regurgitation peak gradient,CID_12300
+LN,79932-0,Tricuspid regurgitation PISA radius,CID_12300
+LN,79933-8,Tricuspid regurgitation vena contracta width,CID_12300
+LN,79921-3,Tricuspid regurgitation Vmax,CID_12300
+LN,79922-1,Tricuspid valve a-prime Vmax,CID_12300
+LN,79923-9,Tricuspid valve A-wave Vmax,CID_12300
+LN,79930-4,Tricuspid valve closure to opening time,CID_12300
+LN,79931-2,Tricuspid valve deceleration time,CID_12300
+LN,18175-0,Tricuspid valve diastolic VTI,CID_12300
+LN,79924-7,Tricuspid valve e-prime Vmax,CID_12300
+LN,79925-4,Tricuspid valve E-wave Vmax,CID_12300
+LN,79938-7,Tricuspid valve mean gradient,CID_12300
+LN,79939-5,Tricuspid valve peak gradient,CID_12300
+LN,18032-3,Tricuspid valve pressure half-time,CID_12300
+LN,79926-2,Tricuspid valve s-prime Vmax,CID_12300
+LN,79927-0,Tricuspid valve Vmax,CID_12300
+CID 12294Â CARDIAC ULTRASOUND PERICARDIUM AND PLEURA FINDING SITEÂ,Home,Â CID 12301Â Measurement Selection Reason,CID_12300
+SCT,56851009,Maximum,CID_12301
+SCT,255605001,Minimum,CID_12301
+DCM,121410,User chosen value,CID_12301
+DCM,121411,Most recent value chosen,CID_12301
+DCM,121412,Mean value chosen,CID_12301
+CID 12300Â CORE ECHO MEASUREMENTÂ,Home,Â CID 12302Â Echo Finding Observation Type,CID_12301
+SCT,14910006,Inspiration,CID_12234
+SCT,58322009,Expiration,CID_12234
+CID 12233Â CARDIAC PHASEÂ,Home,Â CID 12235Â Mitral Valve Anatomic Site,CID_12234
+SCT,399093001,Medial Mitral Annulus,CID_12235
+SCT,399086000,Lateral Mitral Annulus,CID_12235
+SCT,65197004,Mitral Annulus,CID_12235
+CID 12234Â RESPIRATION STATEÂ,Home,Â CID 12236Â Echocardiography Anatomic Site,CID_12235
+SCT,253678000,Thoracic Aortic Coarctation,CID_12236
+SCT,373945007,Pericardial effusion,CID_12236
+CID 12235Â MITRAL VALVE ANATOMIC SITEÂ,Home,Â CID 12237Â Echocardiography Anatomic Site Modifier,CID_12236
+CID 12236Â ECHOCARDIOGRAPHY ANATOMIC SITEÂ,Home,Â CID 12238Â Wall Motion Scoring Scheme,CID_12237
+DCM,125223,4 Point Segment Finding Scale,CID_12238
+DCM,125224,5 Point Segment Finding Scale,CID_12238
+DCM,125225,5 Point Segment Finding Scale With Graded Hypokinesis,CID_12238
+CID 12237Â ECHOCARDIOGRAPHY ANATOMIC SITE MODIFIERÂ,Home,Â CID 12239Â Cardiac Output Property,CID_12238
+SCT,20562-5,Stroke Volume,CID_12239
+SCT,8741-1,Cardiac Output,CID_12239
+CID 12238Â WALL MOTION SCORING SCHEMEÂ,Home,Â CID 12240Â Left Ventricle Area Measurement,CID_12239
+SCT,399030000,Left Ventricular Systolic Area,CID_12240
+SCT,399109006,Left Ventricular Diastolic Area,CID_12240
+SCT,399287000,Left Ventricular Fractional Area Change,CID_12240
+SCT,399293008,"Left Ventricle Epicardial Diastolic Area, psax pap view",CID_12240
+CID 12239Â CARDIAC OUTPUT PROPERTYÂ,Home,Â CID 12241Â Tricuspid Valve Finding Site,CID_12240
